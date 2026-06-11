@@ -1,25 +1,37 @@
 table{
+    
     border: 2px solid black;
     font-size: 20px;
-    padding: 10px;
-    margin: 5px;
+    padding: 15px;
+    margin: 10px;
+    border-collapse: collapse;
 }
 thead{
-    background-color: rgb(94, 88, 88);
+    background-color: rgb(187, 179, 179);
     font-case: uppercase;
-    border-radius: 5px;
+}
+tbody{
+  
+    border-radius: 10px;
 }
 td{
     border: 1px black dotted;
     padding: 5px;
     margin: 5px;
-    border-radius: 5px;
+    
+
 }
+tr{
+
+}
+
 caption{
     font-weight: bold;
     caption-side: top;
 }
 col{
+    border-collapse: collapse;
     border-radius: 5px;
+    background-clip: border-box;
     background-color: rgba(134, 7, 7, 0.658);
 }
