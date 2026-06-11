@@ -1,12 +1,13 @@
 table{
     border: 2px solid black;
     font-size: 20px;
-    padding: 5px;
+    padding: 10px;
     margin: 5px;
 }
 thead{
     background-color: gray;
     font-case: uppercase;
+    border-radius: 5px;
 }
 td{
     border: 1px black dotted;
@@ -19,6 +20,6 @@ caption{
     caption-side: top;
 }
 col{
+    corner-top-shape: 5px;
     background-color: rgba(134, 7, 7, 0.658);
-    border-radius: 5px;
 }
