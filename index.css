@@ -9,6 +9,8 @@ thead{
 }
 td{
     border: 1px black dotted;
+    padding: 5px;
+    margin: 5px;
 }
 caption{
     font-weight: bold;
