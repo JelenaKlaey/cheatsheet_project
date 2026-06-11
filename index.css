@@ -5,7 +5,7 @@ table{
     margin: 5px;
 }
 thead{
-    background-color: gray;
+    background-color: rgb(94, 88, 88);
     font-case: uppercase;
     border-radius: 5px;
 }
@@ -20,6 +20,6 @@ caption{
     caption-side: top;
 }
 col{
-    corner-top-shape: 5px;
+    border-radius: 5px;
     background-color: rgba(134, 7, 7, 0.658);
 }
