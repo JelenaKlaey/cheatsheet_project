@@ -1,7 +1,8 @@
 table{
     border: 2px solid black;
     font-size: 20px;
-
+    padding: 5px;
+    margin: 5px;
 }
 thead{
     background-color: gray;
@@ -11,8 +12,13 @@ td{
     border: 1px black dotted;
     padding: 5px;
     margin: 5px;
+    border-radius: 5px;
 }
 caption{
     font-weight: bold;
     caption-side: top;
+}
+col{
+    background-color: rgba(134, 7, 7, 0.658);
+    border-radius: 5px;
 }
